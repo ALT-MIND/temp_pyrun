@@ -7,7 +7,7 @@ $PythonVersion = '3.11.4'
 $PythonZipName = "python-$PythonVersion-embed-amd64.zip"
 $PythonUrl = "https://www.python.org/ftp/python/$PythonVersion/$PythonZipName"
 $CacheDir = Join-Path $env:TEMP 'py_embed_cache'
-$PropagateExitCode = $true
+$PropagateExitCode = $false
 # ------------------------------------------
 
 # Примусити TLS1.2 для старих PowerShell
